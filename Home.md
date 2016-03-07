@@ -15,5 +15,5 @@ Example usage:
 
 Installation: 
 
-        sudo pip requests install
+        $ pip install requests
            
