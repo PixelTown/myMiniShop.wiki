@@ -9,6 +9,7 @@ Python Library Usage with Database and Parsers
    Example usage:
            
 `import requests
+
 URL = "http://sample.com"
 result = requests.get(URL)`
            
