@@ -4,12 +4,16 @@ Python Library Usage with Database and Parsers
 
 (1) using requests library: 
 
-   Source: https://pypi.python.org/pypi/requests
-           http://docs.python-requests.org/en/master/
-   Example usage:
+Source: https://pypi.python.org/pypi/requests
+        http://docs.python-requests.org/en/master/
+Example usage:
            
         import requests
 
         URL = "http://sample.com"
         result = requests.get(URL)
+
+Installation: 
+
+        sudo pip requests install
            
