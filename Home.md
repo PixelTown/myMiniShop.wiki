@@ -7,9 +7,9 @@ Python Library Usage with Database and Parsers
    Source: https://pypi.python.org/pypi/requests
            http://docs.python-requests.org/en/master/
    Example usage:
-           `
-           import requests
+           
+           `import requests`
             
-           URL = "http://sample.com"
-           result = requests.get(URL) 
-           `
+           `URL = "http://sample.com"`
+           `result = requests.get(URL)`
+           
